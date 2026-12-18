@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="artGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7a9e9f"/>
+      <stop offset="50%" stop-color="#5c8081"/>
+      <stop offset="100%" stop-color="#4a6a7a"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <!-- Fondo abstracto artístico -->
+  <path d="M0 420 Q260 260 512 460 T1024 420 L1024 1024 L0 1024 Z" fill="url(#artGrad)" />
+  <!-- Trazos de pincel orgánicos -->
+  <path d="M120 560 Q220 480 380 560 T700 560 Q860 560 940 640" fill="none" stroke="#ffffff" stroke-width="26" stroke-linecap="round" opacity="0.9" filter="url(#glow)"/>
+  <path d="M80 720 Q180 640 340 720 T660 720 Q820 720 900 800" fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round" opacity="0.85"/>
+  <!-- Nota musical estilizada -->
+  <path d="M450 300 Q450 220 530 220 T610 300 L610 460 Q610 540 530 540 Q450 540 450 460 Z" fill="#ffffff" opacity="0.95"/>
+  <circle cx="690" cy="340" r="22" fill="#ffffff" opacity="0.95"/>
+  <circle cx="720" cy="370" r="18" fill="#ffffff" opacity="0.9"/>
+</svg>

@@ -1,0 +1,21 @@
+{
+  "name": "Mi Flujo de Trabajo",
+  "short_name": "Flujo Trabajo",
+  "description": "Panel personal de convocatorias, CV y seguimiento de postulaciones. Funciona sin conexión.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#7a9e9f",
+  "theme_color": "#7a9e9f",
+  "scope": "./",
+  "lang": "es",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "1024x1024",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
